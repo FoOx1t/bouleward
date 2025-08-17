@@ -1,0 +1,325 @@
+@import url(./fonts.css);
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Montserrat";
+  font-weight: 500;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  height: 100%;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+body {
+  min-width: 320px;
+}
+/* header = start */
+
+.header {
+  background: #282828;
+  padding: 6px 0;
+}
+
+.header__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__nav-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header__nav-left__list {
+  display: flex;
+  gap: 30px;
+}
+
+.header__nav-left__list-item_link {
+  font-family: "Montserrat";
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  text-align: right;
+}
+
+.header__nav-riht-pay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* header - end */
+
+/* banner - start */
+
+.banner {
+  background: url(./../img/banner_bg.png) no-repeat center/cover;
+  height: 700px;
+}
+
+.banner__wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.banner__airpods-desc-h {
+  font-family: "Prosto One", sans-serif;
+  font-weight: 400;
+  font-size: 100px;
+  line-height: 75px;
+  color: #fff;
+}
+
+.banner__airpods-desc-link {
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-size: 20px;
+  text-transform: uppercase;
+  background-color: #fff;
+  padding: 14px;
+  border-radius: 16px;
+  color: #000;
+  gap: 12px;
+  transition: 0.3s;
+}
+
+.banner__airpods-desc {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 38px;
+}
+
+/* airpods - start */
+
+.airpods {
+  background: #151515;
+  padding: 30px 0 55px;
+}
+
+.airpods__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.airpods__main-desc_one {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.airpods__main-desc_one-p {
+  font-family: "Montserrat";
+  width: 538px;
+  font-weight: 500;
+  font-size: 22px;
+  color: #fff;
+}
+
+.airpods__main-desc_two {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 88px;
+  margin-bottom: 50px;
+}
+
+.airpods__main-desc_two-p {
+  width: 540px;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-size: 22px;
+  color: #fff;
+}
+
+.airpods__main-desc_one-img {
+  max-width: 552px;
+  width: 100%;
+}
+
+.airpods__main-desc_one-img img {
+  width: 100%;
+  height: 100%;
+}
+
+.airpods__main-desc_two-img {
+  max-width: 458px;
+  width: 100%;
+}
+
+.airpods__main-desc_two-img img {
+  width: 100%;
+  height: 100%;
+}
+
+.airpos__main-desc_three {
+  display: flex;
+  align-items: center;
+  gap: 88px;
+  margin-bottom: 80px;
+}
+
+.line::before {
+  content: "";
+  display: inline;
+  width: 61px;
+  height: 1px;
+  border-radius: 16px;
+  background: #c4c4c4;
+  position: absolute;
+  top: 50%;
+  left: 115%;
+  transform: translate(-50%, -50%);
+}
+
+.line::after {
+  content: "";
+  display: inline;
+  width: 61px;
+  height: 1px;
+  border-radius: 16px;
+  background: #c4c4c4;
+  position: absolute;
+  top: 50%;
+  right: 94%;
+  transform: translate(-50%, -50%);
+}
+
+.airpos__main-desc_three-p {
+  font-family: "Montserrat";
+  max-width: 334px;
+  font-weight: 700;
+  font-size: 20px;
+  text-align: right;
+  color: #fff;
+}
+
+.airpos__main-desc_three-text-p {
+  font-family: "Montserrat";
+  max-width: 334px;
+  font-weight: 700;
+  font-size: 20px;
+  color: #fff;
+}
+
+.airpos__main-desc_three-img {
+  max-width: 268px;
+  width: 100%;
+  position: relative;
+}
+
+.airpos__main-desc_three-img img {
+  height: 100%;
+  width: 100%;
+}
+
+/* airpods - end */
+
+/* iphone cards - start */
+
+.iphone__wrap {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.iphone__cards-item {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 16px;
+  padding: 15px 48px;
+  gap: 28px;
+  max-width: 255px;
+  width: 100%;
+}
+
+.iphone__cards-item_top {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.iphone__card-item_top-h {
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-size: 20px;
+  color: #000;
+}
+
+.iphone__card-item_top-p {
+  font-weight: 400;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.iphone__cards-item_bottom {
+  background: #000;
+  color: #fff;
+  padding: 8px 58px;
+}
+
+.iphone__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* footer - start */
+
+.footer {
+  background: #282828;
+  padding: 80px 0;
+}
+
+.footer__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer__nav-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.footer__nav-list_items_link {
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  text-align: right;
+}
+
+.footer__nav-socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* footer - end */

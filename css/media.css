@@ -1,0 +1,204 @@
+@media screen and (max-width: 750px) {
+  .line::before {
+  content: "";
+  display: inline;
+  width: 30px;
+  height: 1px;
+  border-radius: 16px;
+  background: #c4c4c4;
+  position: absolute;
+  top: 50%;
+  left: 140%;
+  transform: translate(-50%, -50%);
+}
+
+    .line::after {
+  content: "";
+  display: inline;
+  width: 30px;
+  height: 1px;
+  border-radius: 16px;
+  background: #c4c4c4;
+  position: absolute;
+  top: 50%;
+  right: 120%;
+  transform: translate(-50%, -50%);
+}
+
+.airpos__main-desc_three-p {
+    font-size: 17px;
+}
+
+.airpos__main-desc_three-text-p {
+     font-size: 17px;
+}
+}
+
+@media screen and (max-width: 720px) {
+    .header__wrap {
+     justify-content: space-around;
+    }
+
+    .header__nav-left {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .banner__airpods-desc-h {
+        font-size: 70px;
+    }
+
+
+}
+
+@media screen and (max-width: 670px) {
+    .header__wrap {
+     justify-content: space-around;
+    }
+
+    .header__nav-left {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .banner__airpods-desc-h {
+        font-size: 50px;
+    }
+
+    .airpods__main-desc_one-p {
+        font-size: 15px;
+        word-break: break-all;
+    }
+
+    .airpods__main-desc_two-p {
+        font-size: 15px;
+        word-break: break-all;
+    }
+    
+    .airpos__main-desc_three-p {
+        word-break: break-all;
+    font-size: 15px;
+}
+
+.airpos__main-desc_three-text-p {
+     font-size: 15px;
+     word-break: break-all;
+}
+
+.airpods__main-desc_two {
+    gap: 25px;
+}
+
+.airpods__main-desc_one {
+    gap: 10px;
+}
+}
+
+@media screen and (max-width: 580px) {
+.footer__wrap {
+    flex-direction: column;
+    gap: 35px;
+}
+
+.airpods__main-desc_one {
+    flex-direction: column;
+    gap: 20px;
+}
+
+.airpods__main-desc_two {
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.airpods__main-desc_two-img {
+   
+}
+
+  .airpods__main-desc_one-p {
+    max-width: 320px;
+        font-size: 15px;
+        word-break: break-all;
+    }
+
+    .airpods__main-desc_two-p {
+        max-width: 320px;
+        font-size: 15px;
+        word-break: break-all;
+    }
+    
+    .airpos__main-desc_three-p {
+        word-break: break-all;
+    font-size: 15px;
+}
+
+.airpos__main-desc_three-text-p {
+     font-size: 15px;
+     word-break: break-all;
+}
+
+
+.airpods__main-desc_one-img {
+  max-width: 320px;
+  width: 100%;
+}
+
+.airpods__main-desc_two-img {
+  max-width: 320px;
+  width: 100%;
+}
+
+.airpos__main-desc_three {
+  display: flex;
+ flex-direction: column;
+  gap: 88px;
+  margin-bottom: 80px;
+}
+
+
+.line::before {
+  content: "";
+  width: 0;
+  height: 0;
+ 
+}
+
+.line::after {
+  content: "";
+  width: 0;
+  height: 0;
+}
+
+}
+
+@media screen and (max-width: 390px) {
+.header__wrap {
+    flex-direction: column;
+    gap: 30px;
+}
+
+.banner__airpods-desc-h {
+    font-size: 45px;
+}
+
+ .airpods__main-desc_one-p {
+    max-width: 250px;
+        font-size: 15px;
+        word-break: break-all;
+    }
+
+    .airpods__main-desc_two-p {
+        max-width: 250px;
+        font-size: 15px;
+        word-break: break-all;
+    }
+ 
+
+    .airpos__main-desc_three-text-p {
+        max-width: 250px;
+    }
+
+    .airpos__main-desc_three-p {
+        max-width: 250px;
+    }
+
+}
